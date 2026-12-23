@@ -1,6 +1,6 @@
 # 🐞 vAPI Feedback Bug Report
 
-Professional bug bounty research by **anditriprasetyo** ([Bugcrowd](https://bugcrowd.com/h/anditriprasetyo)).
+Professional bug bounty research by **baron** ([Bugcrowd](https://bugcrowd.com/h/baron)).
 
 Web2, Web3, API, mobile, cloud, and open source security research — only under written program scope, with responsible disclosure.
 

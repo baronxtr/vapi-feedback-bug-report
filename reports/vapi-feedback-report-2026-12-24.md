@@ -1,6 +1,6 @@
 # vAPI Christmas Feedback Challenge — Bug Report
 
-**Reporter:** anditriprasetyo
+**Reporter:** baron
 **Task:** Report a bug or improve the experience (vAPI Christmas)
 **Task URL:** https://api.vapinetwork.ai/tasks/8b13b9cc-d8d5-4ddf-82f3-a0a014cbfc6e
 **Date:** 2026-12-24 (WIB)

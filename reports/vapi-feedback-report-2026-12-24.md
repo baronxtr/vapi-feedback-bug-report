@@ -4,7 +4,7 @@
 **Task:** Report a bug or improve the experience (vAPI Christmas)
 **Task URL:** https://api.vapinetwork.ai/tasks/8b13b9cc-d8d5-4ddf-82f3-a0a014cbfc6e
 **Date:** 2026-12-24 (WIB)
-**Device / client:** Desktop web browser, task page viewed without a paid Call, as the task allows.
+**Device / client / version:** Desktop web browser, vAPI Tasks web client at api.vapinetwork.ai, accessed 2026-12-24 WIB. The task page does not display a client version number, so no version could be recorded; showing the web client version in the footer would make reports like this one more precise. No paid Call or X post was used, as the brief allows.
 **Scope of this report:** Three reproducible issues on the task page itself, plus one flow improvement. No keys, personal information, or private account details are included. No sensitive security finding is disclosed here.
 
 ## Summary
